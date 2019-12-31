@@ -23,7 +23,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-*`admin_id` references `users`
+* `admin_id` references `users`
 * index on `name, unique: true`
 
 ## `channels`
@@ -35,7 +35,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-*`server_id` references `servers`
+* `server_id` references `servers`
 * index on `name, unique: true`
 
 ## `messages`
@@ -48,5 +48,5 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-*`author_id` references `users`
-*`channel_id` references `channels`
+* `author_id` references `users`
+* `channel_id` references `channels`
