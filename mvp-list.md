@@ -9,6 +9,8 @@ Thiscord, a Discord clone, is a freeware VoIP application and digital distributi
 * Users can Users can use a demo login to try the site
 * Users can't use certain features without logging in (create & join servers)
 
-### 3. Servers
-* Logined user can create or join servers
+### 3. Servers(2 Days)
+* Logged in user can create or join servers
+* Logged in user can view servers
+
 
