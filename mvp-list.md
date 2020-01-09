@@ -1,6 +1,6 @@
 # MVP List
 
-Thiscord, a Discord clone, is a freeware VoIP application and digital distribution platform designed for video gaming communities.
+Thiscord, a Discord clone, is a real time live chat platform.
 
 ### 1. Hosting on HeroKu
 
