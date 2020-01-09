@@ -1,5 +1,5 @@
-Welcome to the Discord-clone wiki!
-# Discord Clone Design Document
+Welcome to the Thiscord wiki!
+# Thiscord Design Document
 
 
 * [Schema](https://github.com/ZiluoH/discord_clone/wiki/schema)
