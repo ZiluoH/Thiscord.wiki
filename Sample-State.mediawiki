@@ -1,0 +1,31 @@
+{
+ entities: {
+   users:{
+     id: 1,
+     username: "Demo Boy",
+     email: "demo@demo.demo"
+   },
+   servers:{
+     1: {
+       server_id: 1, 
+       name: "Artemis",
+       admin_id: 1
+     },
+     2: {
+       server_id: 2,
+       name: "Hermes", 
+       admin_id: 1
+     },
+     5: {
+       server_id: 5, 
+       name: "aaa", 
+       admin_id: 1
+     },
+     6: {
+       server_id: 6,
+       name: "sss", 
+       admin_id: 1
+     }
+   }
+ }
+}
